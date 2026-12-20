@@ -122,3 +122,15 @@ cd backend
 - **Student**: `GET /api/student/dashboard`, `GET /api/student/documents`
 - **Documents**: `GET /api/documents/{id}/status`, `POST /api/documents/{id}/reprocess`, `GET /api/documents/{id}/preview`, `GET /api/documents/{id}/download`
 - **AI & Chat**: `POST /api/ai/chat`, `POST /api/ai/chat/stream`, `GET /api/ai/chat/sessions`, `GET /api/ai/chat/{session_id}`, `DELETE /api/ai/chat/{session_id}`
+
+## Research Paper
+
+**CampusSathi AI: A Role-Based Intelligent University Assistance System Using Generative AI, Large Language Models and Retrieval-Augmented Generation**
+
+**Author:** B S Prashantha  
+**USN:** SCA25MCA007  
+**Institution:** Dayananda Sagar University, Bengaluru
+
+The research paper presents the system architecture, automatic document indexing, semantic retrieval, permission-aware RAG methodology, implementation, evaluation methodology and future research directions.
+
+[Read Research Paper (PDF)](docs/CampusSathi_AI_Research_Paper.pdf)
